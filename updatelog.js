@@ -21,6 +21,10 @@
 // extension does not have is worse than a shorter one.
 
 var RELEASES = [
+    { version: "2.1700", notes: [
+        "Commitment alerts now work in the new Lightning agent (CXone)",
+        "Classic agent alerts continue to work as before"
+    ]},
     { version: "2.1600", notes: [
         "Telegram alerts have been removed",
         "The extension no longer contacts any outside server",

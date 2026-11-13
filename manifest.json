@@ -1,6 +1,6 @@
 {
   "name": "Commitment Alert!",
-  "version": "2.1600",
+  "version": "2.1700",
   "manifest_version": 3,
   "action": {
     "default_popup": "popup.html",
@@ -28,6 +28,16 @@
       ],
       "all_frames": true,
       "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "https://*.lightning.force.com/*"
+      ],
+      "js": [
+        "lightning.js"
+      ],
+      "all_frames": false,
+      "run_at": "document_idle"
     }
   ],
   "background": {
@@ -46,7 +56,8 @@
   ],
   "host_permissions": [
     "https://raptor--icagentconsole.na137.visual.force.com/*",
-    "https://*/apex/inContactCommitmentReminder*"
+    "https://*/apex/inContactCommitmentReminder*",
+    "https://*.lightning.force.com/*"
   ],
   "web_accessible_resources": [
     {

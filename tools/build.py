@@ -45,6 +45,7 @@ INCLUDE_FILES = [
     "features.js",
     "DetectKeywordsEngine.js",
     "KeywordSet.js",
+    "lightning.js",
     "EnableDisable.js",
     "popup.js",
     "popup.html",
